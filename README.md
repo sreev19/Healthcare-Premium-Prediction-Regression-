@@ -499,23 +499,6 @@ Users can generate estimated insurance premiums through a simple web interface w
 - Deploy the application to a cloud platform.
 - Implement model monitoring and versioning.
 
-## 📚 Acknowledgements
-
-This project is based on the Codebasics Machine Learning course and its healthcare premium prediction project.
-
-Original project:
-
-https://github.com/codebasics/ml-project-premium-prediction
-
-Course platform:
-
-https://codebasics.io/
-
-Credit goes to Codebasics for the original project implementation and learning resources.
-
-## 📄 License
-
-Refer to the LICENSE file included in the repository for licensing terms.
 
 ## Disclaimer
 
